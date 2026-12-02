@@ -1,0 +1,219 @@
+---
+title: Content as a Discipline
+subtitle: ENGL 5290 Overview 
+author: Eric J. York
+institute: Iowa State University
+date: 8/19/2026
+date-format: "D MMMM YYYY"
+format: revealjs
+theme: moon
+css: style.css
+nagigation-mode: vertical
+smaller: true
+---
+
+# Not The Agenda
+
+Please feel free to ask questions at any time.
+
+:::: {.columns}
+::: {.column width="50%"}
+ 1. **Why content?**
+ 2. **Our work**
+ 3. **The archives**
+:::
+::: {.column width="50%"}
+ 4. **Readings and finals**
+ 5. **Policies etc.**
+ 6. **Dev tooling**
+:::
+::::
+
+# Course Overview
+
+Content strategy expands the role of technical communication beyond the mere production of documents to the achitecture and governance of data ecosystems that support how teams and organizations generate, understand, and act on information. This expansion is transformative: rather than simply writing the docs, content strategists also make decisions about how information circulates, what constitutes authority, and whose needs are served. In this course, you’ll study the impact of content strategy on rhetoric and professional communication through weekly research discusisons, culminating in an academic final, and you’ll use content technologies on real-world data, culminating in a technical final. This dual structure prepares you for both research and work with content. 
+
+# Course Outcomes
+
+By successfully completing this course, you will: 
+
+1. Show understanding of how content is discussed in technical discourse
+2. Articulate content problems and discuss technical and rhetorical solutions 
+3. Use appropriate technolgogies to systematically produce and analyze content
+4. Use content methods in the development of plans for preserving, remediating, and governing content
+5. Relate the primary concerns of content to your research
+
+
+# Content Fields
+
+| Field                       |       Salary | Growth |
+| --------------------------- | -----------: | -----: |
+| 1. Technical Writing           |  $92k median |     1% |
+| 2. Content Strategy            |   $75k–$105k |   5–9% |
+| 3. Content Design / UX Writing |   $90k–$110k |     7% |
+| 4. Knowledge Management        |   $80k–$110k |   5–9% |
+| 5. Ontology & Knowledge Graphs | $110k–$145k+ |  9–20% |
+| 6. Conversational Design       |   $90k–$130k |  7–15% |
+
+# Content Fields (cont.)
+
+| Field                        |       Salary | Growth |
+| ---------------------------- | -----------: | -----: |
+| 7. Content Operations           |   $85k–$120k |  5–10% |
+| 8. Taxonomy / Metadata          |   $70k–$105k |   4–9% |
+| 9. Knowledge Architecture       | $110k–$145k+ |  9–20% |
+| 10. Content Architecture        |  $100k–$140k |  7–12% |
+| 11. Information Architecture    |   $95k–$130k |   7–9% |
+| 12. Content Governance / DAM    |   $85k–$125k |  5–10% |
+
+# Is it Rhetorical?
+
+> There are "two principles of rhetoric. [First,] perceiving and bringing together in one idea the scattered particulars [and second] dividing things again by classes, where the natural joints are. **[T]hese processes of division and bringing together [are] aids to speech and thought**, and if I think any other [person] is able to see things that can naturally be collected into one and divided into many, [them] I follow after and 'walk in [their] footsteps as if [they] were a god'."
+
+::: {.right}
+
+—Plato, *Phaedrus* 265d–266b, 370 BCE ([topostext.org/work/94](https://topostext.org/work/94))
+
+:::
+
+# Our Course Work
+
+:::: {.columns}
+::: {.column width="50%"}
+ 1. **Producing Documentation**
+ 2. **Auditing Systems**
+ 3. **Structuring Data**
+:::
+::: {.column width="50%"}
+ 4. **Remediating Content**
+ 5. **Writing Policies**
+ 6. **Architecting Platforms**
+:::
+::::
+
+# Two Large Archives
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+::: {.bright}
+
+**Website Recovery**
+
+:::
+
+ + ~120 webpage screenshots
+ + Poorly organized
+ + Buried critical info
+ + Redundant copy
+  
+:::
+
+::: {.column width="50%"}
+
+::: {.bright}
+
+**Document Preservation**
+
+:::
+
+ + ~800 numbered .pdfs
+ + Not searchable
+ + No text layers, limited metadata
+ + Legal and ethical implications
+
+:::
+
+::::
+
+# Two Smaller Finals
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+::: {.bright}
+
+**Final Technical**
+
+:::
+
+Building on an archival project, teams create proof-of-concept for a content strategy and test and assess results. Team presentation (12 to 15 mins), and individual memo (500 to 800 words).
+  
+:::
+
+::: {.column width="50%"}
+
+::: {.bright}
+
+**Final Academic**
+
+:::
+
+Early in the semester, you'll draft and revise a proposal. At the end, you'll flesh it out to rough seminar/conference paper that shows genre knowledge and is fairly complete (~ 2k to ~3k words).
+
+:::
+
+::::
+
+# Readings
+
++ 2-3 articles per week (until Fall break)
++ Both academic and industry sources
++ Skim and review, rather than read
++ Should appear in your final academic
+
+# Policies
+
++ Work is gerally due by the week (rather than on a day); you will have time in class
++ Extensions up to a week long are generally no problem
++ Attendance is critically important (but **don't come when sick, please!**)
++ I might cancel class during inclement weather, and will support your judgement, regardless
+
+# Course AI Policy
+
+In this course, you are encouraged to use generative artificial intelligence applications for research, learning, brainstorming, processing data, drafting text, and so on, in keeping with [RPC’s programmatic policy](https://engl.iastate.edu/academics/graduate-studies/graduate-student-manual-home/4-1-about-the-doctoral-programs/phd-in-rhetoric-and-professional-communication-rpc/#RPC%20Statement%20of%20Generative%20Artificial%20Intelligence%20(AI)), especially the principles of verification and authorship. How you make use of AI tools may vary from project to project (as outlined in assignment-specific guidelines) or at your discretion. You are encouraged to discuss uses of AI with your instructor and classmates.
+
+## RPC's Programmatic Policy
+
+**Guiding Principle**: If AI is used, it should be used in ways that support your intellectual capabilities while you maintain direction and ownership of your scholarly contributions. Conversely, AI should not be used in ways that offload or outsource your decision-making, critical thinking, authority, or verification.
+
+## Questions for Decision-Making
+
++ Am I using AI to help develop ideas that I came up with rather than relying on it to generate core arguments or analysis?
++ Am I expressing my ideas in my own words, using AI more as a thought partner or editor rather than as a primary drafter of my text?
++ Have I used my own scholarly judgment to critically evaluate AI-generated suggestions or content?
++ Would I be comfortable explaining my AI use to my committee in detail?
+
+# Dev Tooling
+
+(More linked on [Tools + Resources](https://canvas.iastate.edu/courses/129233/pages/tools-+-resources))
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
++ VS Code
++ Github
++ .sqlite
+
+::: 
+
+::: {.column width="50%"}
+
++ Quarto
++ Poppler
++ Tesseract
+
+:::
+
+::::
+
+# Introductions
+
++ Your name
++ Your hometown
++ Your degree program and year
++ Your research interests
++ Your career goals

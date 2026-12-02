@@ -1,0 +1,34 @@
+.reveal .slides section > h1, .reveal .slides section > h2 {
+  font-family: Lato;
+  font-size: 48px !important;
+}
+.subtitle {
+  text-transform: uppercase;
+}
+.reveal .slide ul li, .reveal .slide ol li {
+  margin-top: .8em !important;
+  padding-left: 1em !important;
+}
+.reveal table {
+  width: 100%;
+}
+.reveal table th,
+.reveal table td {
+  padding: 0.6em 0.8em;
+}
+.reveal .slides p {
+  line-height: 1.65;
+}
+.reveal .slides blockquote p {
+  font-size: 36px !important;
+  font-family: serif;
+}
+.reveal .slides blockquote p strong {
+  color: #b58900;
+}
+.right {
+  text-align: right;
+}
+.bright {
+  color: #eee8d5;
+}
